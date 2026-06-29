@@ -1,48 +1,24 @@
-# 💫 About Me
+Hi, I'm **Muhammad Umar** 👋
 
-Hi! I'm **Muhammad Umar**, an Artificial Intelligence undergraduate who is passionate about transforming ideas into real-world software solutions. I enjoy building projects that combine creativity with technology, with interests spanning **Artificial Intelligence, Machine Learning, Computer Vision, Python Development, Database Systems, Computer Networks,** and **Shopify Development**.
+🎓 Artificial Intelligence Undergraduate passionate about building intelligent and practical software solutions. I enjoy working with **Artificial Intelligence, Machine Learning, Computer Vision, Python, SQL, Computer Networks,** and **Shopify Development** while continuously learning and exploring new technologies.
 
-I believe that the best way to learn is by building. That's why this GitHub serves as a collection of my academic projects, personal experiments, and practical applications that reflect my continuous growth as a developer. Every repository represents a new challenge, a new lesson, and another step toward becoming a better software engineer.
+🚀 **Interests**
 
-<br>
+* 🤖 Artificial Intelligence & Machine Learning
+* 👁️ Computer Vision
+* 🐍 Python Development
+* 🗄️ SQL & Database Systems
+* 🌐 Computer Networks
+* 🛒 Shopify Development
 
-## 🚀 What I Work On
+🎯 **Current Focus**
 
-🤖 Artificial Intelligence & Machine Learning
-👁️ Computer Vision
-🐍 Python Development
-🗄️ SQL & Database Design
-🌐 Computer Networks
-🛒 Shopify Development
+* 🚀 Building AI-powered applications
+* 🏗️ Writing clean and scalable code
+* 📚 Learning Deep Learning & modern technologies
+* 🌍 Contributing to open-source projects
 
-<br>
-
-## 💻 Current Focus
-
-✨ Building production-ready AI applications
-🏗️ Writing clean, scalable, and maintainable code
-🧠 Exploring Machine Learning & Deep Learning techniques
-🌍 Contributing to open-source projects
-🚀 Developing software that solves real-world problems
-
-<br>
-
-## 🎯 Goals
-
-My goal is to become a highly skilled **AI Engineer** and **Software Developer**, capable of designing intelligent, scalable, and impactful software solutions. I'm committed to continuous learning, embracing new technologies, and creating projects that not only strengthen my skills but also make a meaningful difference.
-
-<br>
-
-## 🌱 Always Learning
-
-I'm constantly exploring new tools, frameworks, and technologies to expand my knowledge and stay up to date with the ever-evolving world of software development and Artificial Intelligence.
-
-<br>
-
-## ⭐ Thanks for Visiting!
-
-Thank you for stopping by my GitHub profile! Feel free to explore my repositories, check out my projects, and don't forget to ⭐ a repository if you find it interesting or helpful.
-
+⭐ *Always learning, always building.*
 
 
 ## 🌐 Socials:
